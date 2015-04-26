@@ -38,7 +38,7 @@
 
 ### Sensor
 
-![](pref_sensor.png)
+![](https://github.com/jonabalzer/yas/wiki/pref_sensor.png)
 
 This tab is for setting the calibration parameters of the RGBD sensor.
 
@@ -65,7 +65,7 @@ This tab is for setting the calibration parameters of the RGBD sensor.
 
 ### Alignment
 
-![](pref_alignment.png)
+![](https://github.com/jonabalzer/yas/wiki/pref_alignment.png)
 
 This tab contains all parameters related to view alignment. More infos on the SIFT parameters can be found in the [OpenCV documentation](http://docs.opencv.org/modules/nonfree/doc/feature_detection.html?highlight=sift#sift).
 
@@ -84,7 +84,7 @@ This tab contains all parameters related to view alignment. More infos on the SI
 
 ### Reconstruction
 
-![](pref_reconstruction.png)
+![](https://github.com/jonabalzer/yas/wiki/pref_reconstruction.png)
 
 Parameters of screened [Poisson surface reconstruction](http://www.cs.jhu.edu/~misha/Code/PoissonRecon/Version5.71/).
 
@@ -99,13 +99,13 @@ Parameters of screened [Poisson surface reconstruction](http://www.cs.jhu.edu/~m
 
 ### Visualization
 
-![](pref_visualization.png)
+![](https://github.com/jonabalzer/yas/wiki/pref_visualization.png)
 
 - **Occlusion threshold** Minimum depth variance of four neighboring pixels before it is marked as an occlusion (red) in the live stream.
 
 ### I/O
 
-![](pref_io.png)
+![](https://github.com/jonabalzer/yas/wiki/pref_io.png)
 
 File format options. 
 
@@ -117,7 +117,7 @@ File format options.
 
 ## OpenGL viewer
 
-![](3dviewer.png)
+![](https://github.com/jonabalzer/yas/wiki/3dviewer.png)
 
 - **Press Z key** Reset view to stored view point.
 - **Wheel** Translate camera in z direction.
