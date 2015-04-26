@@ -6,7 +6,7 @@
 
 ## Home screen
 
-![](https://github.com/jonabalzer/yas.wiki.git/main.png)
+![](https://github.com/jonabalzer/yas/wiki/main.png)
 
 - **Record** Start streaming sensor data to disk. Clicking this button triggers a dialogue which lets the user specify the file to stream to. The file should have the extension *.oni*. Note that these files are uncompressed and gain size pretty quickly, several GBs in just a few minutes. ONI files can be opened with YAS through the **File** menu. They emulate the behavior of a real sensor, looping back to the beginning of the stream once its end is reached.
 - **Pause** Stop displaying the live stream.
